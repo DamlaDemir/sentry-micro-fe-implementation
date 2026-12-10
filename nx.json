@@ -38,7 +38,7 @@
     ],
     "sharedGlobals": []
   },
-  "nxCloudAccessToken": "NTIzMWU3NGUtNDA2Yi00NGY2LTk0N2ItNTYyMTJmMjg1Y2Y2fHJlYWQtd3JpdGU=",
+  "nxCloudAccessToken": "CLOUD_ACCESS_TOKEN",
   "generators": {
     "@nx/react": {
       "application": {
